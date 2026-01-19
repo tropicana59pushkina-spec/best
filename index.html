@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Парикмахерская "Тропикана"</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Шапка -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <i class="fas fa-cut"></i>
+                <div class="logo-text">
+                    <h1>Тропикана</h1>
+                    <p>Парикмахерская с 2000 года</p>
+                </div>
+            </div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="#about">О нас</a></li>
+                    <li><a href="#schedule">Расписание</a></li>
+                    <li><a href="#reviews">Отзывы</a></li>
+                    <li><a href="#promotions">Акции</a></li>
+                    <li><a href="#gallery">Галерея</a></li>
+                    <li><a href="#contacts">Контакты</a></li>
+                </ul>
+            </nav>
+            <button class="burger-menu" id="burgerMenu" aria-label="Открыть меню">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Мобильное меню (оверлей) -->
+    <div class="mobile-menu-overlay" id="mobileMenuOverlay"></div>
+    
+    <!-- Мобильное меню -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-header">
+            <div class="mobile-logo">
+                <i class="fas fa-cut"></i>
+                <div class="mobile-logo-text">
+                    <h2>Тропикана</h2>
+                    <p>Парикмахерская с 2000 года</p>
+                </div>
+            </div>
+            <button class="close-mobile-menu" id="closeMobileMenu" aria-label="Закрыть меню">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <ul class="mobile-nav-menu">
+            <li><a href="#about" class="mobile-nav-link"><i class="fas fa-info-circle"></i> О нас</a></li>
+            <li><a href="#schedule" class="mobile-nav-link"><i class="fas fa-calendar-alt"></i> Расписание</a></li>
+            <li><a href="#reviews" class="mobile-nav-link"><i class="fas fa-star"></i> Отзывы</a></li>
+            <li><a href="#promotions" class="mobile-nav-link"><i class="fas fa-percent"></i> Акции</a></li>
+            <li><a href="#gallery" class="mobile-nav-link"><i class="fas fa-images"></i> Галерея</a></li>
+            <li><a href="#contacts" class="mobile-nav-link"><i class="fas fa-map-marker-alt"></i> Контакты</a></li>
+        </ul>
+    </div>
+
+    <!-- О нас -->
+    <section class="about" id="about">    
+        <h2 class="section-title">О нас</h2>
+        <div class="social-links">
+            <a href="https://2gis.ru/perm/firm/70000001006390735?m=56.257696%2C58.010957%2F17.91" class="social-link social-link-2gis" target="_blank">
+                <i class="fa-2gis"><strong>МЫ НА 2ГИС</strong></i>
+            </a>
+        </div>
+        <div class="about-content">
+            <div class="about-text">
+                <strong><p>Парикмахерская "Тропикана" работает с 2000 года, сохраняя лучшие традиции парикмахерского искусства и внедряя современные тенденции. За эти годы мы заслужили доверие тысяч клиентов, став для многих не просто салоном красоты, а местом, где можно расслабиться и доверить свою внешку опытным мастерам.</p></strong>                    <strong><p>Наша команда - это профессионалы с многолетним опытом, которые регулярно повышают свою квалификацию на международных семинарах и конкурсах. Мы используем только качественные материалы и инструменты от ведущих мировых брендов.</p></strong>
+                <div class="about-stats">
+                    <div class="stat">
+                        <div class="stat-value">23+</div>
+                        <div class="stat-label">года опыта</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value">5000+</div>
+                        <div class="stat-label">довольных клиентов</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    <!-- расписание -->
+    <section class='grafic' id="schedule">
+    <iframe class="iframe-content"
+    src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQ1ueLR4oavY44wH6StL29XW64mk9XnOygW5coVcAf18vd-6jLLKwlk1z9AVWT1FkxgQr5Rttw8tRf6/pubhtml?widget=true&amp;headers=false"; chrome=false>
+    </iframe>
+    </section>
+
+       <!-- Отзывы -->
+    <section class="feedback" id="reviews">
+        <div class="container">
+            <h2 class="section-title">Отзывы клиентов</h2>
+            <div class="rating-summary">
+                <div class="average-rating">4.3</div>
+                <div class="rating-stars">
+                    ★★★★☆
+                </div>
+                <p>Средняя оценка на основе 7 отзывов</p>
+                <p>Диапазон оценок: от 3.5 до 5.0</p>
+            </div>
+            <div class="feedback_container"><strong>
+                <div class="rating">
+                    <a>Анна</a>
+                    <div>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                    </div>
+                    <div> 4.3</div>
+                </div></strong>
+                <p>Отличный салон! Мастер Надежда сделала прекрасную стрижку. Очень внимательная, посоветовала как ухаживать за волосами. Обязательно вернусь!</p>
+            </div><br>
+            <div class="feedback_container"><strong>
+                <div class="rating">
+                    <a>Ирина</a>
+                    <div>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                    </div>
+                    <div> 5</div>
+                </div></strong>
+                <p>Лучшая парикмахерская в городе! Хожу сюда уже 5 лет. Мастера - профессионалы высокого уровня. Всегда довольна результатом.</p>
+            </div><br>
+            <div class="feedback_container"><strong>
+                <div class="rating">
+                    <a>Мария</a>
+                    <div>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                    </div>
+                    <div> 4</div>
+                </div></strong>
+                <p>Очень понравилось окрашивание. Цвет получился именно такой, как я хотела. Мастер подобрал оттенок с учетом моего цветотипа. Спасибо!</p>
+            </div><br>
+            <div class="feedback_container"><strong>
+                <div class="rating">
+                    <a>Елена</a>
+                    <div>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                    </div>
+                    <div> 3.5</div>
+                </div></strong>
+                <p>Хороший салон, но пришлось немного подождать, хотя была запись. Стрижка качественная, но ожидание немного подпортило впечатление.</p>
+            </div><br>
+            <div class="feedback_container"><strong>
+                <div class="rating">
+                    <a>Ольга</a>
+                    <div>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                    </div>
+                    <div> 4.5</div>
+                </div></strong>
+                <p>Великолепный сервис! Сделали укладку на свадьбу - все прошло идеально. Волосы держались весь вечер. Очень благодарна мастеру!</p>
+            </div><br>
+                <div class="feedback_container"><strong>
+                <div class="rating">
+                    <a>Светлана</a>
+                    <div>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                    </div>
+                    <div> 5</div>
+                </div></strong>
+                <p>Регулярно делаю здесь стрижку и окрашивание. Ни разу не было разочарования. Профессионалы, которые любят свою работу.</p>
+            </div><br>
+                <div class="feedback_container"><strong>
+                <div class="rating">
+                    <a>Наталья</a>
+                    <div>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                    </div>
+                    <div> 4</div>
+                </div></strong>
+                <p>Хороший салон с приятной атмосферой. Делала каре, все аккуратно и ровно. Мастер внимательно выслушала пожелания. Рекомендую!</p>
+            </div><br>
+            </div>
+            <div class="social-links">
+            <a href="https://2gis.ru/perm/firm/70000001006390735/tab/reviews/addreview?m=56.257442%2C58.010754%2F17.75" class="social-link social-link-2gis" target="_blank">
+                <i class="fa-2gis"><strong>оставить отзыв в 2ГИС</strong></i>
+            </a>
+            
+        </div>
+    </section>
+
+    <div class="promo" id="promotions">
+        <section class="promotion">
+            <p class="subtitle">Специальные предложения для наших клиентов</p>
+        </section>
+        
+        <div class="slider-container">
+            <div class="slider">
+                <!-- Слайд 1 -->
+                <div class="slide active">
+                    <div class="slide-content">
+                        <h2 class="slide-title">Стрижка + Укладка со скидкой 30%</h2>
+                        <p class="slide-description">Получите комплексную услугу от нашего топ-мастера. В стоимость включены консультация, мытье головы, стрижка и укладка. Идеальный образ для важного события!</p>
+                        <div class="price">
+                            <span class="old-price">2500 ₽</span>
+                            1750 ₽
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Слайд 2 -->
+                <div class="slide">
+                    <div class="slide-content">
+                        <span class="promo-badge">ДЛЯ НОВЫХ КЛИЕНТОВ</span>
+                        <h2 class="slide-title">Окрашивание + Уход за волосами</h2>
+                        <p class="slide-description">Профессиональное окрашивание любой сложности с использованием премиальных красок + восстанавливающая маска для волос. Подарок - фирменный бальзам для волос!</p>
+                        <div class="price">
+                            <span class="old-price">4200 ₽</span>
+                            3290 ₽
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Слайд 3 -->
+                <div class="slide">
+                    <div class="slide-content">
+                        <span class="promo-badge">СЕМЕЙНАЯ АКЦИЯ</span>
+                        <h2 class="slide-title">Стрижка для всей семьи</h2>
+                        <p class="slide-description">Приведите на стрижку всех членов семьи и получите скидку 25% на каждую услугу. Детям до 10 лет - подарок от салона и специальная детская стрижка с игрушками.</p>
+                        <div class="price">
+                            <span class="old-price">от 1500 ₽</span>
+                            от 1125 ₽
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Стрелки навигации -->
+            <div class="nav-arrows">
+                <div class="arrow prev-arrow">
+                    <i class="fas fa-chevron-left"></i>
+                </div>
+                <div class="arrow next-arrow">
+                    <i class="fas fa-chevron-right"></i>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Индикаторы слайдов -->
+        <div class="slider-controls">
+            <div class="indicator active" data-slide="0"></div>
+            <div class="indicator" data-slide="1"></div>
+            <div class="indicator" data-slide="2"></div>
+        </div>
+        
+        <p class="footer-note">Акции действуют до 30 декабря 2026 года. Количество предложений ограничено.</p>
+    </div>
+
+     <section id="gallery" class="section">
+        <div>
+            <h2 class="section-title">Галерея работ</h2>
+            <div class="gallery-container">
+                <div class="gallery-item">
+                    <img src="4.jpg" alt="Работа 1">
+                </div>
+                <div class="gallery-item">
+                    <img src="2.jpg" alt="Работа 2">
+                </div>
+                <div class="gallery-item">
+                    <img src="6.jpg"alt="Работа 3">
+                </div>
+                <div class="gallery-item">
+                    <img src="3.jpg" alt="Работа 4">
+                </div>
+                <div class="gallery-item">
+                    <img src="7.jpg" alt="Работа 5">
+                </div>
+                <div class="gallery-item">
+                    <img src="8.jpg" alt="Работа 6">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contacts">
+        <!-- Контакты -->
+        <div class="contacts-section">
+            <div class="contacts-container">
+                <div class="contacts-info">
+                    <h2><strong>Наши контакты</strong></h2>   
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <svg viewBox="0 0 24 24" width="24" height="24">
+                                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                            </svg>
+                            <span><strong>Адрес:</strong> Пермь, ул. Пушкина, д. 7</span>
+                        </div>
+                        <div class="contact-item">
+                            <svg viewBox="0 0 24 24" width="24" height="24">                                    <path d="M20 15.5c-1.25 0-2.45-.2-3.57-.57-.35-.11-.74-.03-1.02.24l-2.2 2.2c-2.83-1.44-5.15-3.75-6.59-6.59l2.2-2.21c.28-.26.36-.65.25-1C8.7 6.45 8.5 5.25 8.5 4c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1 0 9.39 7.61 17 17 17 .55 0 1-.45 1-1v-3.5c0-.55-.45-1-1-1z"/>
+                            </svg>
+                            <span><strong>Телефон:</strong> +7‒919‒492‒85‒04</span>
+                        </div>
+                        <div class="contact-item">
+                            <svg viewBox="0 0 24 24" width="24" height="24">
+                                <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V5h14v14z"/>
+                                <path d="M7 10h2v7H7zm4-3h2v10h-2zm4-2h2v12h-2z"/>
+                            </svg>
+                            <span><strong>Время работы:</strong><br>
+                            Пн — Сб: 08:00–21:00<br>Воскресенье: Выходной</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Карта на всю ширину -->
+<div class="full-width-map">
+    <iframe 
+        src="https://yandex.ru/map-widget/v1/?ll=56.2479%2C58.0133&l=map"
+        frameborder="0" 
+        allowfullscreen 
+        title="ул. Пушкина, 7, Пермь">
+    </iframe>
+</div>      
+    </footer>
+    
+<!-- Кнопки действий -->
+        <button class="scroll-top-btn" id="scrollTopBtn" title="Прокрутить вверх" aria-label="Прокрутить страницу наверх">
+    <i class="fas fa-arrow-up"></i>
+</button>
+
+    <script src="new.js"></script>
+</body>
+</html>
